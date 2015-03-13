@@ -1,6 +1,6 @@
 Welcome to the Zulip-Voting-Bot wiki!
 
-TODO list:
+TODO:
 * Informing how each person voted after results
 * IRV voting capabilities as an alternative voting method
 * Deploy the app in Heroku with GitHub integration
