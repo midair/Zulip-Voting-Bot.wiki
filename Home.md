@@ -1,6 +1,7 @@
 Welcome to the Zulip-Voting-Bot wiki!
 
 TODO:
+* Options should be always listed together with total number of votes
 * Informing how each person voted after results (or similar, we should think a bit more on this..)
 * IRV voting capabilities as an alternative voting method
 * Add command to remove an option (should this be only for the person creating the poll?)
