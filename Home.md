@@ -11,6 +11,8 @@ TODO:
 * Add command to "do proselitism of your vote" (can this be abusive?)
 * Help should be showed only in private messages
 * Create a poll with or without "Add" command allowed
+* Create a poll with deadline
+* Rework the way that the bot handle storage of active votings to be able to redeploy the bot without losing active votings
 
 Done:
 * Being able to add an option after voting started (every person can do it)
