@@ -7,6 +7,8 @@ TODO:
 * Add command to show options again
 * Add command to show options with current votes?
 * Add command to change the name of the poll
+* Add command to "do proselitism of your vote" (can this be abusive?)
+* Help should be showed only in private messages
 
 Done:
 * Being able to add an option after voting started (every person can do it)
