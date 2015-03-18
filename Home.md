@@ -3,12 +3,13 @@ Welcome to the Zulip-Voting-Bot wiki!
 TODO:
 * Informing how each person voted after results (or similar, we should think a bit more on this..)
 * IRV voting capabilities as an alternative voting method
-* Add command to remove an option
+* Add command to remove an option (should this be only for the person creating the poll?)
 * Add command to show options again
 * Add command to show options with current votes?
 * Add command to change the name of the poll
 * Add command to "do proselitism of your vote" (can this be abusive?)
 * Help should be showed only in private messages
+* Create a poll with or without "Add" command allowed
 
 Done:
 * Being able to add an option after voting started (every person can do it)
