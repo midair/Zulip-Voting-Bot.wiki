@@ -1,6 +1,7 @@
 Welcome to the Zulip-Voting-Bot wiki!
 
 TODO:
+* Delay closing results with countdown
 * Life span for active/inactive votings
 * Options should be always listed together with total number of votes
 * Informing how each person voted after results (or similar, we should think a bit more on this..)
