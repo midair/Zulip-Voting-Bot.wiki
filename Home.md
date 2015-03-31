@@ -1,6 +1,8 @@
 Welcome to the Zulip-Voting-Bot wiki!
 
 TODO:
+* A poll without options can never add an entry to the database!
+* Results should delete the entry from database
 * Delay closing results with countdown
 * Life span for active/inactive votings
 * Options should be always listed together with total number of votes
